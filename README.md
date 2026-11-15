@@ -24,6 +24,7 @@ AI is a tool. People are responsible for the experience.
 | **Purpose** | What will people find valuable about the experience? |
 | **Scope** | What should I build or leave out? Could something that already exists do the job? |
 | **Quality** | How will each change affect the overall experience? |
+| **Iteration** | What should I improve next, based on real-world use? |
 | **Sustainability** | Can it sustain itself as technology and the market evolve? |
 
 ## On GitHub
