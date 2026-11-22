@@ -1,6 +1,6 @@
 # Yusuke Ito
 
-**Japanese startup operator based in Bangkok, Thailand.**
+**Japanese startup operator and accelerator program manager based in Bangkok, Thailand.**
 
 I help Japanese startups build their products and businesses, connect with international VCs and corporate partners, and expand globally.
 
