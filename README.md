@@ -13,7 +13,7 @@ I help Japanese startups build their products and businesses, connect with inter
   Hands-on support for 9 startups in a Japanese national government program.
 
 - **2026｜TOKYO SUTEAM**  
-  Startup support and international connections through a Tokyo Metropolitan Government program.
+  Startup selection, support, and international connections through a Tokyo Metropolitan Government program.
 
 ## How I think
 
