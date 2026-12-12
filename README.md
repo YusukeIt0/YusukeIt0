@@ -31,3 +31,15 @@ AI is a tool. People are responsible for the experience.
 ## On GitHub
 
 I start from things I need or want to try, and organize AI teams with clear roles and responsibilities, working through cycles of building, reviewing, and improving. I want to connect this approach across software and business development, so people can focus on final decisions.
+
+### How the projects fit together
+
+Dot Link is the product. The layers below it keep it buildable and running, and Ambient Context was extracted from it so other projects can reuse the same building blocks.
+
+| Layer | Project | Role |
+| :--- | :--- | :--- |
+| **Product** — value for end users | [Dot Link](https://github.com/YusukeIt0/dot-link) | Ambient AI: a practical product that connects AI to the real world |
+| **Library** — reusable technology | [Ambient Context](https://github.com/YusukeIt0/ambient-context) | Extracted from Dot Link: turns real-world surroundings into structured context any AI app can use |
+| **Development** — how the AI team works | [okite](https://github.com/YusukeIt0/okite) | Shared principles, clear responsibilities, rule management and continuity across agents |
+| **Management** — keeping development running | [TSAI UsageBar](https://github.com/YusukeIt0/tsai-usage-bar) | Makes resources, costs and development metrics visible |
+| | [1PassChime](https://github.com/YusukeIt0/1pass-chime) | Keeps human sign-ins and approvals from holding work up |
