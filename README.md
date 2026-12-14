@@ -6,13 +6,13 @@ I build AI products and help Japanese startups bring technology to market and ex
 
 ### Selected experience
 
-- **2025｜AMED AI platform project**  
+- **2025｜[AMED](https://www.amed.go.jp/en/index.html) AI platform project**  
   Designed the product and proposal at EQUES, leading to a contract with AMED, Japan's medical research funding agency.
 
-- **2026｜MIC ICT Startup League**  
+- **2026｜[MIC ICT Startup League](https://ict.startupleague.go.jp/en/)**  
   Hands-on support for 9 startups in a Japanese national government program, including overseas expansion and partnership development, plus final reviews for additional grants.
 
-- **2026｜TOKYO SUTEAM**  
+- **2026｜[TOKYO SUTEAM](https://tokyosuteam.metro.tokyo.lg.jp/eng/)**  
   Expert reviewer in the selection of 10 startups, plus hands-on and overseas expansion support through a Tokyo Metropolitan Government program.
 
 ## How I think
